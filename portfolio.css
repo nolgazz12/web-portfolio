@@ -10,6 +10,7 @@ header i { width: 13px; height: 13px; background: #184ee3; transform: rotate(-19
 h1 { margin: .42em 0; font-size: clamp(64px, 8vw, 138px); font-weight: 560; letter-spacing: -.065em; line-height: 1.03; }
 em { font: italic 1.05em/1 Georgia, 'Times New Roman', serif; color: #164be0; letter-spacing: -.065em; }
 article { display: grid; align-items: center; grid-template-columns: 1.7fr 1fr; gap: 5vw; padding: 34px 0 50px; border-top: 1px solid #b5babf; }
+#nelora-v3 .preview { background: linear-gradient(120deg, #d8f0ff, #84a8cf); }
 .preview { display: block; position: relative; background: linear-gradient(125deg, #e8eff9, #bacde4); overflow: hidden; aspect-ratio: 1.45; border-radius: 5px; }
 .preview img { height: auto; position: absolute; box-shadow: 0 13px 34px #13243f29; transition: transform .45s; }
 .desktop { width: 81%; top: 12%; left: 6%; border-radius: 5px; }

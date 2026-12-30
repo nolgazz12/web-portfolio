@@ -1,8 +1,8 @@
 # Web portfolio
 
-[포트폴리오 보기](https://nolgazz12.github.io/web-portfolio/) · [NELORA 홈페이지](https://nolgazz12.github.io/web-portfolio/nelora/)
+[포트폴리오 보기](https://nolgazz12.github.io/web-portfolio/) · [NELORA V3](https://nolgazz12.github.io/web-portfolio/nelora-v3/) · [NELORA V2](https://nolgazz12.github.io/web-portfolio/nelora/)
 
-각 폴더는 독립적인 정적 웹사이트입니다. NELORA는 가상 브랜드로 만든 시연용 프로젝트이며 문의와 소식 변경 사항은 현재 브라우저에만 저장됩니다.
+V3는 V2의 `nelora/` 폴더에 있는 기본 스타일, 서체, 제품 이미지를 함께 사용합니다. 로컬 미리보기는 저장소 루트에서 `python -m http.server 8000 --bind 127.0.0.1`로 실행하세요. NELORA는 가상 브랜드로 만든 시연용 프로젝트이며 문의와 소식 변경 사항은 현재 브라우저에만 저장됩니다.
 
 ## 새 작품 등록
 
