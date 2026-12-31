@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio Yeobaek — 공간 디자인</title><meta name="description" content="주거와 상업 공간을 위한 스튜디오 여백의 디자인 아카이브와 예상 예산 계산기. 가상 포트폴리오입니다."><link rel="icon" href="data:,"><link rel="stylesheet" href="room.css"><script defer src="room.js"></script></head>
+<body>
+<header><a class="logo" href="#top">Yeobaek<span>✳</span></a><nav><a href="#work">프로젝트</a><a href="#about">스튜디오</a><a href="#plan">예산 계산 <span>↗</span></a></nav></header>
+<main id="top">
+<section class="scene" aria-label="대표 프로젝트"><img class="mainImage" src="view0.webp" alt="거실과 식당을 연결하는 유리 파티션" fetchpriority="high"><div class="shade"></div>
+<div class="caption" aria-live="polite"><div class="eyeline"><span id="number"></span><i></i><span id="type"></span></div><h1></h1><p id="intro"></p><button id="open">공간 들여다보기 <span>↗</span></button></div>
+<div class="switch"><button id="prev" aria-label="이전 공간">←</button><button id="next" aria-label="다음 공간">→</button><div id="thumbs"></div></div></section>
+<section id="work"><div class="heading"><div><small>01 &nbsp; / &nbsp; 프로젝트</small><h2>Selected <em>Spaces</em></h2></div><div id="filters"></div></div><div id="gallery"></div></section>
+<section id="about"><img src="view3.webp" alt="햇빛이 드는 주거 공간" loading="lazy"><div><small>02 &nbsp; / &nbsp; 스튜디오 여백</small><h2>머무는 사람의<br>하루를 그립니다.</h2><p>아침 식탁에 드는 빛, 손이 닿는 선반의 높이, 저녁이면 함께 앉는 자리. 여백은 그곳에서 보낼 하루를 묻는 일부터 시작합니다.</p><p>생활 동선을 먼저 그리고, 빛이 지나가는 길을 따라 소재와 가구를 고릅니다.</p><a href="#plan">내 공간의 예산 알아보기 &nbsp; ↓</a></div></section>
+<section id="plan"><div><small>03 &nbsp; / &nbsp; 프로젝트 준비</small><h2>Plan <em>your space</em></h2><p>면적과 공사 범위를 선택하면 예상 예산이 바뀝니다.</p><p id="picked"></p></div>
+<form><label>공간 유형<select id="kind"><option>주거</option><option>상업</option><option>오피스</option></select></label><label>전용 면적 <output id="areaText"></output><input id="area" type="range" min="8" max="120" value="32"></label>
+<fieldset><legend>공사 범위</legend><label><input type="radio" name="scope" value="0.55"> 부분 시공</label><label><input type="radio" name="scope" value="1" checked> 전체 시공</label></fieldset>
+<label class="option"><input type="checkbox" id="custom"> 맞춤 가구 포함</label>
+<div class="result">예상 예산 <strong id="budget" aria-live="polite"></strong></div><p id="formula"></p><button type="submit">계획서 내려받기 <span>↓</span></button><p>가상 단가로 계산한 포트폴리오 예시입니다. 실제 견적이 아니며 입력 내용은 전송되지 않습니다.</p></form></section>
+</main><footer><a href="#top">Yeobaek ↑</a><span>가상 스튜디오 · 모든 사진은 공간 연출 예시입니다.</span><a href="../">웹 포트폴리오 ↗</a></footer>
+<dialog aria-labelledby="project"><button class="close" aria-label="닫기">×</button><img alt=""><div><small></small><h2 id="project"></h2><p></p><dl></dl><button class="choose">이 공간을 기준으로 예산 계산 <span>↗</span></button></div></dialog>
+</body></html>
